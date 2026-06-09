@@ -1,0 +1,14 @@
+funcao seta 
+        = (  ) => {  }
+
+
+
+objeto
+
+pessoa = (
+var nome : "Lucas"
+var idade : 17
+
+)
+for () {}
+map   filter  reduce
